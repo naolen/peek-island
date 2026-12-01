@@ -38,7 +38,7 @@
     "e2e": "xvfb-run -a electron --no-sandbox scripts/e2e.js"
   },
   "devDependencies": {
-    "electron": "^45.0.0",
+    "electron": "^45.5.0",
     "electron-builder": "^26.0.0",
     "hoodiecrow-imap": "^3.3.1"
   },
